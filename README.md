@@ -1,6 +1,6 @@
 # Tinoco Rutas — descarga para Android
 
-### 👉 [Descargar Tinoco Rutas](https://github.com/Jorgetin221/tinoco-rutas-descarga/releases/latest/download/TinocoRutas.apk)
+### 👉 [Descargar Tinoco Rutas](https://github.com/Jorgetin221/tinoco-rutas-descarga/raw/main/TinocoRutas.apk)
 
 1. Toca el enlace y espera a que baje el archivo.
 2. Toca **Abrir**. La primera vez, permite **"Instalar apps desconocidas"** para tu navegador y regresa.
